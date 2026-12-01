@@ -1,4 +1,4 @@
-# Reachlane — ₹19 outreach starter kit
+# Reachlane — ₹19 outreac starter kit
 
 A responsive, searchable career research website. It includes 13 leadership profiles researched from **official company pages** (reviewed 2026-11-22), official career links, and downloadable outreach templates plus tracker. A ₹19 Razorpay order / verification flow is provided, but **live payments are disabled until configured**.
 
