@@ -1,4 +1,3 @@
-
 name: Build Job
 
 on:
@@ -11,7 +10,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Code checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Maven Build
         run: mvn install
@@ -21,7 +20,7 @@ jobs:
     needs: Build
     steps:
       - name: Code checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Run tests on the main branch
         run: mvn test
